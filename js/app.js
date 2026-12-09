@@ -9,7 +9,7 @@ function addToCart(product) {
 }
 function getCartTotal() {
   const total = cart.reduce((sum, p) => sum + p.price, 0);
-  return utils.formatPrice(total);
+  return utils.formatCurrency(total);
 }
 
 function renderProducts(list) {
