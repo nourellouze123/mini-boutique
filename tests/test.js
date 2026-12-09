@@ -4,7 +4,7 @@ const { cart, addToCart } = require('../js/app.js');
 
 // --- Test 1 : formatage des prix ---
 assert.strictEqual(formatPrice(12.5), '12,50 €');
-console.log('✔ formatPrice');
+console.log('✔ formatCurrency');
 
 // --- Test 2 : panier ---
 addToCart({ id: 1, name: 'Cahier', price: 3.5 });

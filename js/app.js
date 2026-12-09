@@ -19,7 +19,7 @@ function renderProducts(list) {
       (p) => `
     <article class="product-card">
       <h3>${p.name}</h3>
-      <p>${utils.formatPrice(p.price)}</p>
+      <p>${utils.formatCurrency (p.price)}</p>
       <button class="btn" data-id="${p.id}">Ajouter</button>
     </article>`
     )
