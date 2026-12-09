@@ -1,0 +1,14 @@
+const assert = require('assert');
+const { formatPrice } = require('../js/utils.js');
+const { cart, addToCart } = require('../js/app.js');
+
+// --- Test 1 : formatage des prix ---
+assert.strictEqual(formatPrice(12.5), '12,50 €');
+console.log('✔ formatPrice');
+
+// --- Test 2 : panier ---
+addToCart({ id: 1, name: 'Cahier', price: 3.5 });
+assert.strictEqual(cart.length, 1);
+console.log('✔ addToCart');
+
+console.log('Tous les tests passent.');

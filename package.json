@@ -1,0 +1,8 @@
+{
+  "name": "mini-boutique",
+  "version": "1.0.0",
+  "description": "Petit projet web pour s'entraîner à Git (branches, merges, conflits)",
+  "scripts": {
+    "test": "node tests/test.js"
+  }
+}
