@@ -5,5 +5,5 @@ function formatPrice(price) {
 }
 
 if (typeof module !== 'undefined') {
-  module.exports = { formatPrice };
+  module.exports = { formatCurrency};
 }

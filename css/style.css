@@ -10,7 +10,8 @@ body {
 
 /* ========== En-tête ========== */
 .site-header {
-  background: #1f2937;
+  background: #0f766e;
+  box-shadow: 0 2px 6px rgba(0,0,0,.3);
   color: white;
   padding: 16px 24px;
 }
@@ -42,13 +43,14 @@ main {
 
 /* ========== Boutons ========== */
 .btn {
-  background: #2563eb;
+  background: #16a34a;
   color: white;
   border: none;
   padding: 8px 14px;
-  border-radius: 4px;
+  border-radius: 999px;
   cursor: pointer;
 }
+
 
 .btn:hover {
   background: #1d4ed8;

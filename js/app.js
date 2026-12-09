@@ -7,6 +7,10 @@ const cart = [];
 function addToCart(product) {
   cart.push(product);
 }
+function getCartTotal() {
+  const total = cart.reduce((sum, p) => sum + p.price, 0);
+  return utils.formatCurrency(total);
+}
 
 function renderProducts(list) {
   const container = document.getElementById('products');
@@ -15,7 +19,7 @@ function renderProducts(list) {
       (p) => `
     <article class="product-card">
       <h3>${p.name}</h3>
-      <p>${utils.formatPrice(p.price)}</p>
+      <p>${utils.formatCurrency (p.price)}</p>
       <button class="btn" data-id="${p.id}">Ajouter</button>
     </article>`
     )
@@ -33,5 +37,5 @@ if (typeof document !== 'undefined') {
 }
 
 if (typeof module !== 'undefined') {
-  module.exports = { cart, addToCart };
+  module.exports = { cart, addToCart, getCartTotal };
 }
