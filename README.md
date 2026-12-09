@@ -16,3 +16,6 @@ npm test
 ## Contribuer
 
 Voir `TASKS.md` : chaque tâche se fait dans sa propre branche.
+## Installation
+
+Aucune dépendance : cloner le dépôt puis ouvrir `index.html`.
