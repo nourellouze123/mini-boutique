@@ -1,9 +1,9 @@
 // Fonctions utilitaires
 
-function formatPrice(price) {
+function formatCurrency(price) {
   return price.toFixed(2).replace('.', ',') + ' €';
 }
 
 if (typeof module !== 'undefined') {
-  module.exports = { formatPrice };
+  module.exports = { formatCurrency};
 }
